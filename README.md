@@ -10,6 +10,10 @@
   </a>
 </p>
 
+<p align="center">
+  <img src="./Code%2C%20Learn%2C%20Build%2C%20Repeat%20Animation.gif" width="180" alt="Code, Learn, Build, Repeat Animation" />
+</p>
+
 ---
 
 ## 💫 About Me:
