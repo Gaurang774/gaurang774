@@ -1,3 +1,17 @@
+<h1 align="center">👋 Hey there, I'm Gaurang</h1>
+
+<p align="center">
+  <strong>CSE (Data Science) Student | GDGoc Technical Team Lead | IITB Finalist</strong>
+</p>
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=BB9AF7&center=true&vCenter=true&width=650&lines=Exploring+AI+%26+New+Technologies;Hobbyist+Developer+%26+Data+Science+Enthusiast;Continuously+Improving+Every+Single+Day" alt="Typing SVG" />
+  </a>
+</p>
+
+---
+
 ## 💫 About Me:
 
 🎓 Computer Science & Engineering Student (Specialization: Data Science)<br>
